@@ -44,7 +44,6 @@ This project is a Python-based application developed using Google Colab to analy
 The application helps analyze academic performance, identify top-performing students, and find subjects that require improvement.
 
 ## Author
-Your Name
+KARTHIK
 
-## License
-MIT License
+
